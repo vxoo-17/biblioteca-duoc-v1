@@ -14,7 +14,6 @@ public class PrestamoRepository {
         return listaPrestamos;
     }
 
-    // ESTE ES EL QUE TE FALTABA O TENÍA OTRO NOMBRE
     public Prestamo buscarPorId(int id) {
         for (Prestamo p : listaPrestamos) {
             if (p.getId_prestamo() == id) {
